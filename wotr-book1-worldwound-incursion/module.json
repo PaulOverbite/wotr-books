@@ -1,0 +1,93 @@
+{
+  "id": "wotr-book1-worldwound-incursion",
+  "title": "WotR Book 1 – The Worldwound Incursion",
+  "description": "PF2e conversion of Wrath of the Righteous Book 1: The Worldwound Incursion. Requires wotr-mythic-ruleset.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "PaulOverbite",
+      "url": "https://github.com/PaulOverbite"
+    }
+  ],
+  "url": "https://github.com/PaulOverbite/wotr-PF2E-Conversion",
+  "manifest": "https://raw.githubusercontent.com/PaulOverbite/wotr-PF2E-Conversion/main/wotr-book1-worldwound-incursion/module.json",
+  "download": "https://github.com/PaulOverbite/wotr-PF2E-Conversion/releases/latest/download/wotr-book1-worldwound-incursion.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.11.1",
+          "verified": "7.11.1"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "wotr-mythic-ruleset",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/init.js"],
+  "packs": [
+    {
+      "name": "wotr-b1-actors",
+      "label": "Book 1 – Actors",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b1-items",
+      "label": "Book 1 – Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b1-journals",
+      "label": "Book 1 – Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b1-scenes",
+      "label": "Book 1 – Scenes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b1-rolltables",
+      "label": "Book 1 – Rollable Tables",
+      "path": "packs/rolltables",
+      "type": "RollTable",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b1-macros",
+      "label": "Book 1 – Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b1-playlists",
+      "label": "Book 1 – Playlists",
+      "path": "packs/playlists",
+      "type": "Playlist",
+      "system": "pf2e"
+    }
+  ],
+  "packFolders": []
+}

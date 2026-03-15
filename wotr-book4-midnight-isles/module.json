@@ -1,0 +1,93 @@
+{
+  "id": "wotr-book4-midnight-isles",
+  "title": "WotR Book 1 – The Midnight Isles",
+  "description": "PF2e conversion of Wrath of the Righteous Book 1: The Midnight Isles. Requires wotr-mythic-ruleset.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "PaulOverbite",
+      "url": "https://github.com/PaulOverbite"
+    }
+  ],
+  "url": "https://github.com/PaulOverbite/wotr-PF2E-Conversion",
+  "manifest": "https://raw.githubusercontent.com/PaulOverbite/wotr-PF2E-Conversion/main/wotr-book4-midnight-isles/module.json",
+  "download": "https://github.com/PaulOverbite/wotr-PF2E-Conversion/releases/latest/download/wotr-book4-midnight-isles.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.11.1",
+          "verified": "7.11.1"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "wotr-mythic-ruleset",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/init.js"],
+  "packs": [
+    {
+      "name": "wotr-b4-actors",
+      "label": "Book 4 – Actors",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b4-items",
+      "label": "Book 4 – Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b4-journals",
+      "label": "Book 4 – Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b4-scenes",
+      "label": "Book 4 – Scenes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b4-rolltables",
+      "label": "Book 4 – Rollable Tables",
+      "path": "packs/rolltables",
+      "type": "RollTable",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b4-macros",
+      "label": "Book 4 – Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b4-playlists",
+      "label": "Book 4 – Playlists",
+      "path": "packs/playlists",
+      "type": "Playlist",
+      "system": "pf2e"
+    }
+  ],
+  "packFolders": []
+}

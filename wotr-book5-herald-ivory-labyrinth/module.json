@@ -1,0 +1,93 @@
+{
+  "id": "wotr-book5-herald-ivory-labyrinth",
+  "title": "WotR Book 1 – Herald of the Ivory Labyrinth",
+  "description": "PF2e conversion of Wrath of the Righteous Book 1: Herald of the Ivory Labyrinth. Requires wotr-mythic-ruleset.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "PaulOverbite",
+      "url": "https://github.com/PaulOverbite"
+    }
+  ],
+  "url": "https://github.com/PaulOverbite/wotr-PF2E-Conversion",
+  "manifest": "https://raw.githubusercontent.com/PaulOverbite/wotr-PF2E-Conversion/main/wotr-book5-herald-ivory-labyrinth/module.json",
+  "download": "https://github.com/PaulOverbite/wotr-PF2E-Conversion/releases/latest/download/wotr-book5-herald-ivory-labyrinth.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.11.1",
+          "verified": "7.11.1"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "wotr-mythic-ruleset",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/init.js"],
+  "packs": [
+    {
+      "name": "wotr-b5-actors",
+      "label": "Book 5 – Actors",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b5-items",
+      "label": "Book 5 – Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b5-journals",
+      "label": "Book 5 – Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b5-scenes",
+      "label": "Book 5 – Scenes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b5-rolltables",
+      "label": "Book 5 – Rollable Tables",
+      "path": "packs/rolltables",
+      "type": "RollTable",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b5-macros",
+      "label": "Book 5 – Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b5-playlists",
+      "label": "Book 5 – Playlists",
+      "path": "packs/playlists",
+      "type": "Playlist",
+      "system": "pf2e"
+    }
+  ],
+  "packFolders": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "wotr-book6-city-of-locusts",
+  "title": "WotR Book 1 – City of Locusts",
+  "description": "PF2e conversion of Wrath of the Righteous Book 1: City of Locusts. Requires wotr-mythic-ruleset.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "PaulOverbite",
+      "url": "https://github.com/PaulOverbite"
+    }
+  ],
+  "url": "https://github.com/PaulOverbite/wotr-PF2E-Conversion",
+  "manifest": "https://raw.githubusercontent.com/PaulOverbite/wotr-PF2E-Conversion/main/wotr-book6-city-of-locusts/module.json",
+  "download": "https://github.com/PaulOverbite/wotr-PF2E-Conversion/releases/latest/download/wotr-book6-city-of-locusts.zip",
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.11.1",
+          "verified": "7.11.1"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "wotr-mythic-ruleset",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/init.js"],
+  "packs": [
+    {
+      "name": "wotr-b6-actors",
+      "label": "Book 6 – Actors",
+      "path": "packs/actors",
+      "type": "Actor",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b6-items",
+      "label": "Book 6 – Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b6-journals",
+      "label": "Book 6 – Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b6-scenes",
+      "label": "Book 6 – Scenes",
+      "path": "packs/scenes",
+      "type": "Scene",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b6-rolltables",
+      "label": "Book 6 – Rollable Tables",
+      "path": "packs/rolltables",
+      "type": "RollTable",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b6-macros",
+      "label": "Book 6 – Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "pf2e"
+    },
+    {
+      "name": "wotr-b6-playlists",
+      "label": "Book 6 – Playlists",
+      "path": "packs/playlists",
+      "type": "Playlist",
+      "system": "pf2e"
+    }
+  ],
+  "packFolders": []
+}

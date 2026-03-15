@@ -1,0 +1,49 @@
+# ========================
+# FoundryVTT / LevelDB
+# ========================
+
+# LevelDB compiled pack output — committed to `release` branch only, not main/dev
+packs/**/*.ldb
+packs/**/*.log
+packs/**/LOCK
+packs/**/CURRENT
+packs/**/MANIFEST-*
+packs/**/*.sst
+
+# Foundry user data (if symlinked locally)
+Data/
+userData/
+
+# ========================
+# Node / npm
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ========================
+# Build output
+# ========================
+dist/
+build/
+*.zip
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# Secrets
+# ========================
+.env
+.env.local
+secrets.json
